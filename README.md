@@ -30,3 +30,10 @@ Then open http://localhost:8812
 ## Put it online (free)
 Drag the folder onto https://app.netlify.com/drop, or push it to a GitHub repo and enable GitHub Pages.
 No build step is needed.
+
+## How it is live now (set up 2026-12-01)
+- Site: https://syczfx.club (Netlify project `wonderful-pegasus-5cc910`, deployed by Netlify Drop).
+- Numbers: GitHub repo `itzVane/gold-arc-site` runs `update_signal.py` every hour and commits `signal.json`.
+  The page reads it from GitHub (`signalUrl` in `config.js`), so Netlify never needs a redeploy for new numbers.
+- To change the page (prices, dates, text): edit the files, push to GitHub, then zip `index.html`, `config.js`
+  and `signal.json` and drop the zip on the Netlify project's overview page.
