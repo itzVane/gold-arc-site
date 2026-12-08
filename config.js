@@ -14,7 +14,7 @@ window.V12 = {
 
   // Prices in USD
   price: {
-    deal: 30,      // price while the deal runs
+    deal: 49,      // price while the deal runs
     regular: 99,   // crossed-out price (also shown after the deal ends)
     final: 299,    // the planned later price. Set to null to stop mentioning it anywhere
     signalMonthly: 30
